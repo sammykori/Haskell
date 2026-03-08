@@ -1,4 +1,6 @@
 double x = x+x
 
 main :: IO ()
-main = print (double 5)
+main = do
+    print (double 5) 
+    print (sum[1..500])
